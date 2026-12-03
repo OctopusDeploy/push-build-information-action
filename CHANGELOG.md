@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.1.11](https://github.com/OctopusDeploy/push-build-information-action/compare/v4.1.10...v4.1.11) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump follow-redirects from 1.16.1 to 1.16.3 ([#464](https://github.com/OctopusDeploy/push-build-information-action/issues/464)) ([e9bc2ed](https://github.com/OctopusDeploy/push-build-information-action/commit/e9bc2edceeb0aa667e71d00312e89d51ce2bc9de))
+* **deps:** bump minimatch, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, typescript-eslint and @typescript-eslint/utils ([#465](https://github.com/OctopusDeploy/push-build-information-action/issues/465)) ([ae7feea](https://github.com/OctopusDeploy/push-build-information-action/commit/ae7feeaf786f24bc0265e67ba53bdeb6d851d1e1))
+* **deps:** update dependency @octokit/webhooks-types to v6.11.0 ([#458](https://github.com/OctopusDeploy/push-build-information-action/issues/458)) ([f193111](https://github.com/OctopusDeploy/push-build-information-action/commit/f19311157080f542115cc8badddfd5f65da6fea7))
+
 ## [4.1.10](https://github.com/OctopusDeploy/push-build-information-action/compare/v4.1.9...v4.1.10) (2026-10-28)
 
 
