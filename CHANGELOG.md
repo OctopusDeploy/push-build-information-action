@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.12](https://github.com/OctopusDeploy/push-build-information-action/compare/v4.1.11...v4.1.12) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.10 ([#473](https://github.com/OctopusDeploy/push-build-information-action/issues/473)) ([1d30a12](https://github.com/OctopusDeploy/push-build-information-action/commit/1d30a121f6f7d867a435b125f5d46804f7852b7f))
+
 ## [4.1.11](https://github.com/OctopusDeploy/push-build-information-action/compare/v4.1.10...v4.1.11) (2026-12-01)
 
 
